@@ -104,6 +104,10 @@
 - **Email:** yuzukirin@naver.com · **Phone:** 010-9551-0800
 - **Portfolio PPT / Notion:** Safe pet 상세 문서 및 발표 자료 연동 예정
 
+## 🖼️ 이미지 테스트
+
+![테스트 이미지](./images/a.jpg)
+
 ---
 
 <p align="center">
